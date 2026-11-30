@@ -1,36 +1,36 @@
 {
- "stand": "2026-11-29T06:30",
+ "stand": "2026-11-30T06:30",
  "beitraege": [
   {
-   "id": "18037417871906706",
-   "titel": "Group Managed Service Accounts: Passwörter automatisch verwalten statt manuell pflegen",
-   "bild": "/assets/instagram/18037417871906706.jpg",
-   "link": "https://www.instagram.com/reel/DgSvdrohtGF/",
-   "datum": "2026-11-28",
+   "id": "18016525961990081",
+   "titel": "Proxy ARP einfach erklärt: Wenn der Router für ein anderes Gerät antwortet",
+   "bild": "/assets/instagram/18016525961990081.jpg",
+   "link": "https://www.instagram.com/reel/DgVUPbQBDMU/",
+   "datum": "2026-11-29",
    "art": "VIDEO"
   },
   {
-   "id": "18340273141302338",
-   "titel": "PsPing statt Ping: Warum der klassische Ping-Test nicht ausreicht",
-   "bild": "/assets/instagram/18340273141302338.jpg",
-   "link": "https://www.instagram.com/reel/DgSNHbshlaI/",
-   "datum": "2026-11-28",
+   "id": "18148780102598719",
+   "titel": "PCIe-Passthrough in der VM: Wie IOMMU den Speicherzugriff absichert",
+   "bild": "/assets/instagram/18148780102598719.jpg",
+   "link": "https://www.instagram.com/reel/DgUx8jsMmnM/",
+   "datum": "2026-11-29",
    "art": "VIDEO"
   },
   {
-   "id": "18143959933642531",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 132",
-   "bild": "/assets/instagram/18143959933642531.jpg",
-   "link": "https://www.instagram.com/reel/DgSJsNnI3mM/",
-   "datum": "2026-11-28",
+   "id": "18184586143437622",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 133",
+   "bild": "/assets/instagram/18184586143437622.jpg",
+   "link": "https://www.instagram.com/reel/DgUueHDhsOY/",
+   "datum": "2026-11-29",
    "art": "VIDEO"
   },
   {
-   "id": "18121388138606741",
-   "titel": "Indirekte Prompt Injection: Wenn Webseiten Ihrer KI Befehle geben",
-   "bild": "/assets/instagram/18121388138606741.jpg",
-   "link": "https://www.instagram.com/reel/DgRxpbdICWU/",
-   "datum": "2026-11-28",
+   "id": "18198944311397140",
+   "titel": "Gratuitous ARP erklärt: Normale Netzwerkmeldung oder Angriff?",
+   "bild": "/assets/instagram/18198944311397140.jpg",
+   "link": "https://www.instagram.com/reel/DgUWg3WJsoj/",
+   "datum": "2026-11-29",
    "art": "VIDEO"
   }
  ]
