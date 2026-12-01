@@ -1,36 +1,36 @@
 {
- "stand": "2026-11-30T06:30",
+ "stand": "2026-12-01T06:30",
  "beitraege": [
   {
-   "id": "18016525961990081",
-   "titel": "Proxy ARP einfach erklärt: Wenn der Router für ein anderes Gerät antwortet",
-   "bild": "/assets/instagram/18016525961990081.jpg",
-   "link": "https://www.instagram.com/reel/DgVUPbQBDMU/",
-   "datum": "2026-11-29",
+   "id": "17917268199474918",
+   "titel": "Skeleton-Key-Angriff: Wenn ein Login zum Generalschlüssel wird",
+   "bild": "/assets/instagram/17917268199474918.jpg",
+   "link": "https://www.instagram.com/reel/DgX5C1yRkaw/",
+   "datum": "2026-11-30",
    "art": "VIDEO"
   },
   {
-   "id": "18148780102598719",
-   "titel": "PCIe-Passthrough in der VM: Wie IOMMU den Speicherzugriff absichert",
-   "bild": "/assets/instagram/18148780102598719.jpg",
-   "link": "https://www.instagram.com/reel/DgUx8jsMmnM/",
-   "datum": "2026-11-29",
+   "id": "18458755729123694",
+   "titel": "KI-Nutzung im Unternehmen: Erst Daten klassifizieren, dann eingeben!",
+   "bild": "/assets/instagram/18458755729123694.jpg",
+   "link": "https://www.instagram.com/reel/DgXWsjXAk1d/",
+   "datum": "2026-11-30",
    "art": "VIDEO"
   },
   {
-   "id": "18184586143437622",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 133",
-   "bild": "/assets/instagram/18184586143437622.jpg",
-   "link": "https://www.instagram.com/reel/DgUueHDhsOY/",
-   "datum": "2026-11-29",
+   "id": "18663898237060181",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 134",
+   "bild": "/assets/instagram/18663898237060181.jpg",
+   "link": "https://www.instagram.com/reel/DgXTRQLJ2Fo/",
+   "datum": "2026-11-30",
    "art": "VIDEO"
   },
   {
-   "id": "18198944311397140",
-   "titel": "Gratuitous ARP erklärt: Normale Netzwerkmeldung oder Angriff?",
-   "bild": "/assets/instagram/18198944311397140.jpg",
-   "link": "https://www.instagram.com/reel/DgUWg3WJsoj/",
-   "datum": "2026-11-29",
+   "id": "18040999571890070",
+   "titel": "DDR5-6000 im Vergleich: CL30 vs. CL40 – warum Latenz genauso wichtig ist wie Takt",
+   "bild": "/assets/instagram/18040999571890070.jpg",
+   "link": "https://www.instagram.com/reel/DgW7OvpB0DL/",
+   "datum": "2026-11-30",
    "art": "VIDEO"
   }
  ]
