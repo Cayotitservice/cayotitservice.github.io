@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-04T06:30",
+ "stand": "2026-12-05T06:30",
  "beitraege": [
   {
-   "id": "17995023206862381",
-   "titel": "Pointer vs. Wert erklärt: Warum falsche Speicheradressen Datenfehler verursachen",
-   "bild": "/assets/instagram/17995023206862381.jpg",
-   "link": "https://www.instagram.com/reel/Dgfnb0DzmRd/",
-   "datum": "2026-12-03",
+   "id": "17919793899554158",
+   "titel": "DSGVO: Widerruf der Einwilligung muss so einfach sein wie die Zustimmung",
+   "bild": "/assets/instagram/17919793899554158.jpg",
+   "link": "https://www.instagram.com/reel/DgiMOUFIKCC/",
+   "datum": "2026-12-04",
    "art": "VIDEO"
   },
   {
-   "id": "18107395541372660",
-   "titel": "Disk2vhd: Laufenden Windows-PC risikofrei als virtuelle Testkopie sichern",
-   "bild": "/assets/instagram/18107395541372660.jpg",
-   "link": "https://www.instagram.com/reel/DgfFG28hd8M/",
-   "datum": "2026-12-03",
+   "id": "18141390505734575",
+   "titel": "Von der Röhre zum OLED: Die Entwicklung der Monitore erklärt",
+   "bild": "/assets/instagram/18141390505734575.jpg",
+   "link": "https://www.instagram.com/reel/Dghp5eyBa0k/",
+   "datum": "2026-12-04",
    "art": "VIDEO"
   },
   {
-   "id": "17932495188181920",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 137",
-   "bild": "/assets/instagram/17932495188181920.jpg",
-   "link": "https://www.instagram.com/reel/DgfBpzoB8mM/",
-   "datum": "2026-12-03",
+   "id": "18121273928007065",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 138",
+   "bild": "/assets/instagram/18121273928007065.jpg",
+   "link": "https://www.instagram.com/reel/DghmdzDhuxa/",
+   "datum": "2026-12-04",
    "art": "VIDEO"
   },
   {
-   "id": "18136970317747251",
-   "titel": "Scope einfach erklärt: Warum gleiche Variablennamen unterschiedliche Werte haben",
-   "bild": "/assets/instagram/18136970317747251.jpg",
-   "link": "https://www.instagram.com/reel/Dgepn_5Jnwa/",
-   "datum": "2026-12-03",
+   "id": "17994942339119167",
+   "titel": "Rekursion ohne wachsenden Stack? Tail Recursion einfach erklärt",
+   "bild": "/assets/instagram/17994942339119167.jpg",
+   "link": "https://www.instagram.com/reel/DghOau_TOiX/",
+   "datum": "2026-12-04",
    "art": "VIDEO"
   }
  ]
