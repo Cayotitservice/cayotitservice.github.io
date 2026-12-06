@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-05T06:30",
+ "stand": "2026-12-06T06:30",
  "beitraege": [
   {
-   "id": "17919793899554158",
-   "titel": "DSGVO: Widerruf der Einwilligung muss so einfach sein wie die Zustimmung",
-   "bild": "/assets/instagram/17919793899554158.jpg",
-   "link": "https://www.instagram.com/reel/DgiMOUFIKCC/",
-   "datum": "2026-12-04",
+   "id": "18032724260875216",
+   "titel": "Mehr vCPUs, trotzdem langsam? CPU Co-Stop bei virtuellen Maschinen erklärt",
+   "bild": "/assets/instagram/18032724260875216.jpg",
+   "link": "https://www.instagram.com/reel/DgkxAlkt3WR/",
+   "datum": "2026-12-05",
    "art": "VIDEO"
   },
   {
-   "id": "18141390505734575",
-   "titel": "Von der Röhre zum OLED: Die Entwicklung der Monitore erklärt",
-   "bild": "/assets/instagram/18141390505734575.jpg",
-   "link": "https://www.instagram.com/reel/Dghp5eyBa0k/",
-   "datum": "2026-12-04",
+   "id": "17885603247587471",
+   "titel": "Bessere KI-Antworten durch Struktur: Rolle, Ziel, Kontext, Ausgabeformat",
+   "bild": "/assets/instagram/17885603247587471.jpg",
+   "link": "https://www.instagram.com/reel/DgkOqejhXmr/",
+   "datum": "2026-12-05",
    "art": "VIDEO"
   },
   {
-   "id": "18121273928007065",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 138",
-   "bild": "/assets/instagram/18121273928007065.jpg",
-   "link": "https://www.instagram.com/reel/DghmdzDhuxa/",
-   "datum": "2026-12-04",
+   "id": "18110802368629809",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 139",
+   "bild": "/assets/instagram/18110802368629809.jpg",
+   "link": "https://www.instagram.com/reel/DgkLO2mNtfp/",
+   "datum": "2026-12-05",
    "art": "VIDEO"
   },
   {
-   "id": "17994942339119167",
-   "titel": "Rekursion ohne wachsenden Stack? Tail Recursion einfach erklärt",
-   "bild": "/assets/instagram/17994942339119167.jpg",
-   "link": "https://www.instagram.com/reel/DghOau_TOiX/",
-   "datum": "2026-12-04",
+   "id": "18143018362629338",
+   "titel": "40 Jahre PC-Grafik: Von CGA-Pixeln bis Echtzeit-Raytracing erklärt",
+   "bild": "/assets/instagram/18143018362629338.jpg",
+   "link": "https://www.instagram.com/reel/DgjzM8MATc-/",
+   "datum": "2026-12-05",
    "art": "VIDEO"
   }
  ]
