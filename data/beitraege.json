@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-06T06:30",
+ "stand": "2026-12-07T06:30",
  "beitraege": [
   {
-   "id": "18032724260875216",
-   "titel": "Mehr vCPUs, trotzdem langsam? CPU Co-Stop bei virtuellen Maschinen erklärt",
-   "bild": "/assets/instagram/18032724260875216.jpg",
-   "link": "https://www.instagram.com/reel/DgkxAlkt3WR/",
-   "datum": "2026-12-05",
+   "id": "18644133010040919",
+   "titel": "ECC UDIMM vs. RDIMM: Warum gleiche Kapazität nicht kompatibel bedeutet",
+   "bild": "/assets/instagram/18644133010040919.jpg",
+   "link": "https://www.instagram.com/reel/DgnV1M-I0D1/",
+   "datum": "2026-12-06",
    "art": "VIDEO"
   },
   {
-   "id": "17885603247587471",
-   "titel": "Bessere KI-Antworten durch Struktur: Rolle, Ziel, Kontext, Ausgabeformat",
-   "bild": "/assets/instagram/17885603247587471.jpg",
-   "link": "https://www.instagram.com/reel/DgkOqejhXmr/",
-   "datum": "2026-12-05",
+   "id": "17993112759092242",
+   "titel": "Arbeitsspeicher voll? Das steckt wirklich dahinter (RAM-Analyse mit RAMMap)",
+   "bild": "/assets/instagram/17993112759092242.jpg",
+   "link": "https://www.instagram.com/reel/Dgmzd9OqB1_/",
+   "datum": "2026-12-06",
    "art": "VIDEO"
   },
   {
-   "id": "18110802368629809",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 139",
-   "bild": "/assets/instagram/18110802368629809.jpg",
-   "link": "https://www.instagram.com/reel/DgkLO2mNtfp/",
-   "datum": "2026-12-05",
+   "id": "18185426560434369",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 140",
+   "bild": "/assets/instagram/18185426560434369.jpg",
+   "link": "https://www.instagram.com/reel/DgmwEpYNqkO/",
+   "datum": "2026-12-06",
    "art": "VIDEO"
   },
   {
-   "id": "18143018362629338",
-   "titel": "40 Jahre PC-Grafik: Von CGA-Pixeln bis Echtzeit-Raytracing erklärt",
-   "bild": "/assets/instagram/18143018362629338.jpg",
-   "link": "https://www.instagram.com/reel/DgjzM8MATc-/",
-   "datum": "2026-12-05",
+   "id": "18017662250993650",
+   "titel": "Ordner blockiert? So findest du den blockierenden Prozess mit Process Monitor",
+   "bild": "/assets/instagram/18017662250993650.jpg",
+   "link": "https://www.instagram.com/reel/DgmYAJvBFgP/",
+   "datum": "2026-12-06",
    "art": "VIDEO"
   }
  ]
