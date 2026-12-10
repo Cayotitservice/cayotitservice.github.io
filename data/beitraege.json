@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-09T06:30",
+ "stand": "2026-12-10T06:30",
  "beitraege": [
   {
-   "id": "18182812984382753",
-   "titel": "Memory Overcommit erklärt: Wenn zu viel RAM versprochen wird",
-   "bild": "/assets/instagram/18182812984382753.jpg",
-   "link": "https://www.instagram.com/reel/DgsfackJ0m5/",
-   "datum": "2026-12-08",
+   "id": "18029618171945986",
+   "titel": "System Prompts erklärt: Wer bestimmt, wie eine KI antwortet?",
+   "bild": "/assets/instagram/18029618171945986.jpg",
+   "link": "https://www.instagram.com/reel/DgvEMZvPdBz/",
+   "datum": "2026-12-09",
    "art": "VIDEO"
   },
   {
-   "id": "18139279471776834",
-   "titel": "Datenminimierung erklärt: Weniger Daten sammeln = weniger Risiko für dein Unternehmen",
-   "bild": "/assets/instagram/18139279471776834.jpg",
-   "link": "https://www.instagram.com/reel/Dgr9DZjRn9C/",
-   "datum": "2026-12-08",
+   "id": "18064787795548486",
+   "titel": "SMB Relay Angriff erklärt: Wenn Anmeldungen zur Eintrittskarte werden",
+   "bild": "/assets/instagram/18064787795548486.jpg",
+   "link": "https://www.instagram.com/reel/Dguh2m_BeIq/",
+   "datum": "2026-12-09",
    "art": "VIDEO"
   },
   {
-   "id": "18458411923120628",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 142",
-   "bild": "/assets/instagram/18458411923120628.jpg",
-   "link": "https://www.instagram.com/reel/Dgr5nxkBb2G/",
-   "datum": "2026-12-08",
+   "id": "18115879163231521",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 143",
+   "bild": "/assets/instagram/18115879163231521.jpg",
+   "link": "https://www.instagram.com/reel/DgueadLpKZ0/",
+   "datum": "2026-12-09",
    "art": "VIDEO"
   },
   {
-   "id": "17948956437383386",
-   "titel": "Route Summarization erklärt: Netzwege bündeln statt Routingtabellen überlasten",
-   "bild": "/assets/instagram/17948956437383386.jpg",
-   "link": "https://www.instagram.com/reel/DgrhleHq536/",
-   "datum": "2026-12-08",
+   "id": "18138680539780203",
+   "titel": "TCPView: Aktive Netzwerkverbindungen erkennen & unbekannte Ziele stoppen",
+   "bild": "/assets/instagram/18138680539780203.jpg",
+   "link": "https://www.instagram.com/reel/DguGe_tqjLU/",
+   "datum": "2026-12-09",
    "art": "VIDEO"
   }
  ]
