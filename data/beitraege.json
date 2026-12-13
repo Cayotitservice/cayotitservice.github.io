@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-12T06:30",
+ "stand": "2026-12-13T06:30",
  "beitraege": [
   {
-   "id": "18291987853292623",
-   "titel": "Windows Print Spooler: Warum er ohne Drucker zum Sicherheitsrisiko wird",
-   "bild": "/assets/instagram/18291987853292623.jpg",
-   "link": "https://www.instagram.com/reel/Dg0NxPEzEZX/",
-   "datum": "2026-12-11",
+   "id": "18295351165293990",
+   "titel": "Supportdaten für Werbung nutzen? Was Unternehmen rechtlich beachten müssen",
+   "bild": "/assets/instagram/18295351165293990.jpg",
+   "link": "https://www.instagram.com/reel/Dg2ypvVuVjV/",
+   "datum": "2026-12-12",
    "art": "VIDEO"
   },
   {
-   "id": "17904375894610495",
-   "titel": "Strg+H: Begriffe blitzschnell ersetzen statt einzeln ändern",
-   "bild": "/assets/instagram/17904375894610495.jpg",
-   "link": "https://www.instagram.com/reel/DgzrbvrBRmw/",
-   "datum": "2026-12-11",
+   "id": "17935425015423955",
+   "titel": "LDAP ohne Schutz: Wie Angreifer Windows-Logins abfangen (LDAP Relay Angriff)",
+   "bild": "/assets/instagram/17935425015423955.jpg",
+   "link": "https://www.instagram.com/reel/Dg2QPROylGG/",
+   "datum": "2026-12-12",
    "art": "VIDEO"
   },
   {
-   "id": "17913511278671063",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 145",
-   "bild": "/assets/instagram/17913511278671063.jpg",
-   "link": "https://www.instagram.com/reel/DgzoGAYhMGi/",
-   "datum": "2026-12-11",
+   "id": "18086000918437269",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 146",
+   "bild": "/assets/instagram/18086000918437269.jpg",
+   "link": "https://www.instagram.com/reel/Dg2MzFOQfHZ/",
+   "datum": "2026-12-12",
    "art": "VIDEO"
   },
   {
-   "id": "17973967659078121",
-   "titel": "Few-Shot Prompting: Mit Beispielen bessere KI-Ergebnisse erzielen",
-   "bild": "/assets/instagram/17973967659078121.jpg",
-   "link": "https://www.instagram.com/reel/DgzP-WQBp4u/",
-   "datum": "2026-12-11",
+   "id": "18117063812270817",
+   "titel": "CPU langsam trotz Leerlauf? So bremst Thermal Throttling deinen PC",
+   "bild": "/assets/instagram/18117063812270817.jpg",
+   "link": "https://www.instagram.com/reel/Dg10xhkxc2X/",
+   "datum": "2026-12-12",
    "art": "VIDEO"
   }
  ]
