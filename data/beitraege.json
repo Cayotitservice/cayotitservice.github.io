@@ -1,28 +1,36 @@
 {
- "stand": "2026-12-14T06:31",
+ "stand": "2026-12-15T06:30",
  "beitraege": [
   {
-   "id": "18045971396839981",
-   "titel": "WDigest-Risiko: Wie Windows Passwörter im Klartext preisgeben kann",
-   "bild": "/assets/instagram/18045971396839981.jpg",
-   "link": "https://www.instagram.com/reel/Dg5XXQjSbef/",
-   "datum": "2026-12-13",
+   "id": "18109081931354205",
+   "titel": "E-Mail früher vs. heute: POP3 vs. Microsoft 365 einfach erklärt",
+   "bild": "/assets/instagram/18109081931354205.jpg",
+   "link": "https://www.instagram.com/reel/Dg78L2Qi4sU/",
+   "datum": "2026-12-14",
    "art": "VIDEO"
   },
   {
-   "id": "17935425015423955",
-   "titel": "LDAP ohne Schutz: Wie Angreifer Windows-Logins abfangen (LDAP Relay Angriff)",
-   "bild": "/assets/instagram/17935425015423955.jpg",
-   "link": "https://www.instagram.com/reel/Dg2QPROylGG/",
-   "datum": "2026-12-12",
+   "id": "17892456789485885",
+   "titel": "Virtuelle Festplatten: Thin, Thick Lazy Zeroed oder Eager Zeroed?",
+   "bild": "/assets/instagram/17892456789485885.jpg",
+   "link": "https://www.instagram.com/reel/Dg7Z0_WuMSH/",
+   "datum": "2026-12-14",
    "art": "VIDEO"
   },
   {
-   "id": "18117063812270817",
-   "titel": "CPU langsam trotz Leerlauf? So bremst Thermal Throttling deinen PC",
-   "bild": "/assets/instagram/18117063812270817.jpg",
-   "link": "https://www.instagram.com/reel/Dg10xhkxc2X/",
-   "datum": "2026-12-12",
+   "id": "18384313732240584",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 148",
+   "bild": "/assets/instagram/18384313732240584.jpg",
+   "link": "https://www.instagram.com/reel/Dg7WZRMBjpE/",
+   "datum": "2026-12-14",
+   "art": "VIDEO"
+  },
+  {
+   "id": "18056757407602127",
+   "titel": "Daten löschen – aber richtig: So funktioniert ein Löschkonzept",
+   "bild": "/assets/instagram/18056757407602127.jpg",
+   "link": "https://www.instagram.com/reel/Dg6-XM2Bayw/",
+   "datum": "2026-12-14",
    "art": "VIDEO"
   }
  ]
