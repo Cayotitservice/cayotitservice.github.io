@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-15T06:30",
+ "stand": "2026-12-16T06:30",
  "beitraege": [
   {
-   "id": "18109081931354205",
-   "titel": "E-Mail früher vs. heute: POP3 vs. Microsoft 365 einfach erklärt",
-   "bild": "/assets/instagram/18109081931354205.jpg",
-   "link": "https://www.instagram.com/reel/Dg78L2Qi4sU/",
-   "datum": "2026-12-14",
+   "id": "18193939006416388",
+   "titel": "NAT einfach erklärt: Source NAT vs. Destination NAT im Netzwerk",
+   "bild": "/assets/instagram/18193939006416388.jpg",
+   "link": "https://www.instagram.com/reel/Dg-g9X-BiGB/",
+   "datum": "2026-12-15",
    "art": "VIDEO"
   },
   {
-   "id": "17892456789485885",
-   "titel": "Virtuelle Festplatten: Thin, Thick Lazy Zeroed oder Eager Zeroed?",
-   "bild": "/assets/instagram/17892456789485885.jpg",
-   "link": "https://www.instagram.com/reel/Dg7Z0_WuMSH/",
-   "datum": "2026-12-14",
+   "id": "18259175038308120",
+   "titel": "12V-2x6 vs 12VHPWR: Warum der neue GPU-Stromstecker sicherer ist",
+   "bild": "/assets/instagram/18259175038308120.jpg",
+   "link": "https://www.instagram.com/reel/Dg9-oLSxRcz/",
+   "datum": "2026-12-15",
    "art": "VIDEO"
   },
   {
-   "id": "18384313732240584",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 148",
-   "bild": "/assets/instagram/18384313732240584.jpg",
-   "link": "https://www.instagram.com/reel/Dg7WZRMBjpE/",
-   "datum": "2026-12-14",
+   "id": "18667976845029243",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 149",
+   "bild": "/assets/instagram/18667976845029243.jpg",
+   "link": "https://www.instagram.com/reel/Dg97MGAz3Lo/",
+   "datum": "2026-12-15",
    "art": "VIDEO"
   },
   {
-   "id": "18056757407602127",
-   "titel": "Daten löschen – aber richtig: So funktioniert ein Löschkonzept",
-   "bild": "/assets/instagram/18056757407602127.jpg",
-   "link": "https://www.instagram.com/reel/Dg6-XM2Bayw/",
-   "datum": "2026-12-14",
+   "id": "18081884756769770",
+   "titel": "Warum ein einzelner Datenträger heute nicht mehr genügt (RAID, SAN, SDS erklärt)",
+   "bild": "/assets/instagram/18081884756769770.jpg",
+   "link": "https://www.instagram.com/reel/Dg9jJ_1RS0W/",
+   "datum": "2026-12-15",
    "art": "VIDEO"
   }
  ]
