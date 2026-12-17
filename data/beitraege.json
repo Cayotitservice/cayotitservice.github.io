@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-16T06:30",
+ "stand": "2026-12-17T06:30",
  "beitraege": [
   {
-   "id": "18193939006416388",
-   "titel": "NAT einfach erklärt: Source NAT vs. Destination NAT im Netzwerk",
-   "bild": "/assets/instagram/18193939006416388.jpg",
-   "link": "https://www.instagram.com/reel/Dg-g9X-BiGB/",
-   "datum": "2026-12-15",
+   "id": "18365109052222246",
+   "titel": "DSGVO: Recht auf Einschränkung der Verarbeitung einfach erklärt",
+   "bild": "/assets/instagram/18365109052222246.jpg",
+   "link": "https://www.instagram.com/reel/DhBFy8eBrUo/",
+   "datum": "2026-12-16",
    "art": "VIDEO"
   },
   {
-   "id": "18259175038308120",
-   "titel": "12V-2x6 vs 12VHPWR: Warum der neue GPU-Stromstecker sicherer ist",
-   "bild": "/assets/instagram/18259175038308120.jpg",
-   "link": "https://www.instagram.com/reel/Dg9-oLSxRcz/",
-   "datum": "2026-12-15",
+   "id": "18646279834017838",
+   "titel": "Cloudspeicher verwalten ohne eigene Software – Azure Storage Explorer erklärt",
+   "bild": "/assets/instagram/18646279834017838.jpg",
+   "link": "https://www.instagram.com/reel/DhAjawsBBBE/",
+   "datum": "2026-12-16",
    "art": "VIDEO"
   },
   {
-   "id": "18667976845029243",
-   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 149",
-   "bild": "/assets/instagram/18667976845029243.jpg",
-   "link": "https://www.instagram.com/reel/Dg97MGAz3Lo/",
-   "datum": "2026-12-15",
+   "id": "18197941852401459",
+   "titel": "Experiment: Was die KI ausgibt wenn man IT eingibt Teil 150",
+   "bild": "/assets/instagram/18197941852401459.jpg",
+   "link": "https://www.instagram.com/reel/DhAf_BjOcfA/",
+   "datum": "2026-12-16",
    "art": "VIDEO"
   },
   {
-   "id": "18081884756769770",
-   "titel": "Warum ein einzelner Datenträger heute nicht mehr genügt (RAID, SAN, SDS erklärt)",
-   "bild": "/assets/instagram/18081884756769770.jpg",
-   "link": "https://www.instagram.com/reel/Dg9jJ_1RS0W/",
-   "datum": "2026-12-15",
+   "id": "18141174883659211",
+   "titel": "Broadcast-Sturm im Netzwerk: Wenn der Switch überflutet wird",
+   "bild": "/assets/instagram/18141174883659211.jpg",
+   "link": "https://www.instagram.com/reel/DhAH8p-hU7a/",
+   "datum": "2026-12-16",
    "art": "VIDEO"
   }
  ]
