@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-19T06:30",
+ "stand": "2026-12-20T06:30",
  "beitraege": [
+  {
+   "id": "17915728413309530",
+   "titel": "Ein Klick sperrt das verlorene Firmenhandy, ein zweiter löscht die Firmendaten. Voraussetzung: Es war vorher eingebunden. IT-Erstgespräch, 3",
+   "bild": "/assets/instagram/17915728413309530.jpg",
+   "link": "https://www.instagram.com/reel/DhI0JwUT9K9/",
+   "datum": "2026-12-19",
+   "art": "VIDEO"
+  },
+  {
+   "id": "18150261844588254",
+   "titel": "Zeitraum und Vertretung eintragen, mehr braucht es nicht. Kunden wissen dann sofort, wen sie erreichen. IT-Erstgespräch, 30 Minuten per Team",
+   "bild": "/assets/instagram/18150261844588254.jpg",
+   "link": "https://www.instagram.com/p/DhIR2yxjHmz/",
+   "datum": "2026-12-19",
+   "art": "CAROUSEL_ALBUM"
+  },
+  {
+   "id": "18185585395437145",
+   "titel": "Überklebte Codes am Parkautomaten oder gefälschte Briefe führen auf Betrugsseiten. So prüfen Sie die Adresse hinter dem Code, bevor Sie zahl",
+   "bild": "/assets/instagram/18185585395437145.jpg",
+   "link": "https://www.instagram.com/reel/DhIHfhsBXUJ/",
+   "datum": "2026-12-19",
+   "art": "VIDEO"
+  },
   {
    "id": "18138547771689377",
    "titel": "Telefonnummern und die wichtigsten Handgriffe auf Papier. Griffbereit, auch wenn kein Rechner mehr läuft. IT-Erstgespräch, 30 Minuten per Te",
    "bild": "/assets/instagram/18138547771689377.jpg",
    "link": "https://www.instagram.com/reel/DhGWQUXhNmX/",
    "datum": "2026-12-18",
-   "art": "VIDEO"
-  },
-  {
-   "id": "17984004225155697",
-   "titel": "Ein Schutzprogramm auf jedem Gerät, alle Warnungen an einer Stelle. So bleibt kein Alarm ungesehen. IT-Erstgespräch, 30 Minuten per Teams – ",
-   "bild": "/assets/instagram/17984004225155697.jpg",
-   "link": "https://www.instagram.com/p/DhFz7kuDBQT/",
-   "datum": "2026-12-18",
-   "art": "CAROUSEL_ALBUM"
-  },
-  {
-   "id": "18141688180640623",
-   "titel": "Eine einzige Sicherung im Büro hilft nicht, wenn es brennt oder eingebrochen wird. Drei Kopien, zwei Speicherarten, eine außer Haus: So einf",
-   "bild": "/assets/instagram/18141688180640623.jpg",
-   "link": "https://www.instagram.com/reel/DhFiztFJnAh/",
-   "datum": "2026-12-18",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18108185849419773",
-   "titel": "Lange Passphrase statt Jahreszahl mit Ausrufezeichen. Und merken muss sie sich niemand: Das übernimmt ein Passwortmanager. IT-Erstgespräch, ",
-   "bild": "/assets/instagram/18108185849419773.jpg",
-   "link": "https://www.instagram.com/reel/DhDu9erqlav/",
-   "datum": "2026-12-17",
    "art": "VIDEO"
   }
  ]
