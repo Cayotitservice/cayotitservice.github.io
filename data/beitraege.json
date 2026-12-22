@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-21T06:30",
+ "stand": "2026-12-22T06:30",
  "beitraege": [
+  {
+   "id": "18152392738573542",
+   "titel": "Ihr Kalender zeigt nur freie Zeiten, der Kunde tippt. Weniger Mails, mehr Zeit für die Arbeit. IT-Erstgespräch, 30 Minuten per Teams – jetzt",
+   "bild": "/assets/instagram/18152392738573542.jpg",
+   "link": "https://www.instagram.com/reel/DhOElf-yAXK/",
+   "datum": "2026-12-21",
+   "art": "VIDEO"
+  },
+  {
+   "id": "18120259469599463",
+   "titel": "Die Grundregel der Datensicherung zum Merken. Damit überstehen Ihre Daten auch Brand, Einbruch oder Defekt. IT-Erstgespräch, 30 Minuten per ",
+   "bild": "/assets/instagram/18120259469599463.jpg",
+   "link": "https://www.instagram.com/p/DhNiURUjMLg/",
+   "datum": "2026-12-21",
+   "art": "CAROUSEL_ALBUM"
+  },
+  {
+   "id": "18422024122080022",
+   "titel": "Fünf Dateien mit ähnlichem Namen, und keiner weiß, welche gilt. Der Versionsverlauf merkt sich jeden Stand, zeigt wer was geändert hat und h",
+   "bild": "/assets/instagram/18422024122080022.jpg",
+   "link": "https://www.instagram.com/reel/DhNRF0rTN4S/",
+   "datum": "2026-12-21",
+   "art": "VIDEO"
+  },
   {
    "id": "18660967471051222",
    "titel": "Geschäftsbriefe sechs Jahre, Rechnungen acht Jahre: Ein Mailarchiv bewahrt alles automatisch und unveränderbar auf. IT-Erstgespräch, 30 Minu",
    "bild": "/assets/instagram/18660967471051222.jpg",
    "link": "https://www.instagram.com/reel/DhLY7VwT1Zd/",
    "datum": "2026-12-20",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18017031551994909",
-   "titel": "Passwort plus Handy oder Sicherheitsschlüssel: Erst zwei verschiedene Faktoren schützen Ihr Konto wirklich. Ein zweites Passwort ist nur noc",
-   "bild": "/assets/instagram/18017031551994909.jpg",
-   "link": "https://www.instagram.com/p/DhK2qSDDKAY/",
-   "datum": "2026-12-20",
-   "art": "CAROUSEL_ALBUM"
-  },
-  {
-   "id": "18097119335226613",
-   "titel": "Papierkorb leeren reicht nicht, gelöschte Dateien lassen sich oft wiederherstellen. So werden Festplatten sicher gelöscht oder vernichtet, m",
-   "bild": "/assets/instagram/18097119335226613.jpg",
-   "link": "https://www.instagram.com/reel/DhKsSmSQD0W/",
-   "datum": "2026-12-20",
-   "art": "VIDEO"
-  },
-  {
-   "id": "17915728413309530",
-   "titel": "Ein Klick sperrt das verlorene Firmenhandy, ein zweiter löscht die Firmendaten. Voraussetzung: Es war vorher eingebunden. IT-Erstgespräch, 3",
-   "bild": "/assets/instagram/17915728413309530.jpg",
-   "link": "https://www.instagram.com/reel/DhI0JwUT9K9/",
-   "datum": "2026-12-19",
    "art": "VIDEO"
   }
  ]
