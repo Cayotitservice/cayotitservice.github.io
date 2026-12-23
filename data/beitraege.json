@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-22T06:30",
+ "stand": "2026-12-23T06:30",
  "beitraege": [
+  {
+   "id": "18160531225531178",
+   "titel": "Mehrfaktor heißt: zwei verschiedene Arten von Nachweisen, etwa Wissen und Besitz. Warum ein SMS-Code nur die Mindestlösung ist und Passkeys ",
+   "bild": "/assets/instagram/18160531225531178.jpg",
+   "link": "https://www.instagram.com/reel/DhQpZmXTnMl/",
+   "datum": "2026-12-22",
+   "art": "VIDEO"
+  },
+  {
+   "id": "18034499150919691",
+   "titel": "Hinter jedem Code steckt ein Link, den Sie nicht sehen. Ihr Handy zeigt die Adresse vor dem Öffnen an: Ein Blick darauf genügt. IT-Erstgespr",
+   "bild": "/assets/instagram/18034499150919691.jpg",
+   "link": "https://www.instagram.com/p/DhQHG6BDD1L/",
+   "datum": "2026-12-22",
+   "art": "CAROUSEL_ALBUM"
+  },
+  {
+   "id": "18159006661466502",
+   "titel": "Jahreszeit plus Jahreszahl gehört zu den Mustern, die Angreifer zuerst ausprobieren. Besser sind lange Passphrasen, für jedes Konto eine eig",
+   "bild": "/assets/instagram/18159006661466502.jpg",
+   "link": "https://www.instagram.com/reel/DhP17k9pIep/",
+   "datum": "2026-12-22",
+   "art": "VIDEO"
+  },
   {
    "id": "18152392738573542",
    "titel": "Ihr Kalender zeigt nur freie Zeiten, der Kunde tippt. Weniger Mails, mehr Zeit für die Arbeit. IT-Erstgespräch, 30 Minuten per Teams – jetzt",
    "bild": "/assets/instagram/18152392738573542.jpg",
    "link": "https://www.instagram.com/reel/DhOElf-yAXK/",
    "datum": "2026-12-21",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18120259469599463",
-   "titel": "Die Grundregel der Datensicherung zum Merken. Damit überstehen Ihre Daten auch Brand, Einbruch oder Defekt. IT-Erstgespräch, 30 Minuten per ",
-   "bild": "/assets/instagram/18120259469599463.jpg",
-   "link": "https://www.instagram.com/p/DhNiURUjMLg/",
-   "datum": "2026-12-21",
-   "art": "CAROUSEL_ALBUM"
-  },
-  {
-   "id": "18422024122080022",
-   "titel": "Fünf Dateien mit ähnlichem Namen, und keiner weiß, welche gilt. Der Versionsverlauf merkt sich jeden Stand, zeigt wer was geändert hat und h",
-   "bild": "/assets/instagram/18422024122080022.jpg",
-   "link": "https://www.instagram.com/reel/DhNRF0rTN4S/",
-   "datum": "2026-12-21",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18660967471051222",
-   "titel": "Geschäftsbriefe sechs Jahre, Rechnungen acht Jahre: Ein Mailarchiv bewahrt alles automatisch und unveränderbar auf. IT-Erstgespräch, 30 Minu",
-   "bild": "/assets/instagram/18660967471051222.jpg",
-   "link": "https://www.instagram.com/reel/DhLY7VwT1Zd/",
-   "datum": "2026-12-20",
    "art": "VIDEO"
   }
  ]
