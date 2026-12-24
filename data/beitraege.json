@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-23T06:30",
+ "stand": "2026-12-24T06:30",
  "beitraege": [
+  {
+   "id": "17972310945232294",
+   "titel": "Schluss mit der Suche in dreißig Einzelchats. Kanäle in Teams bündeln Fragen, Fotos und Dateien je Baustelle oder Kunde. IT-Erstgespräch, 30",
+   "bild": "/assets/instagram/17972310945232294.jpg",
+   "link": "https://www.instagram.com/reel/DhTOUofzyeJ/",
+   "datum": "2026-12-23",
+   "art": "VIDEO"
+  },
+  {
+   "id": "18157853665527881",
+   "titel": "Gelöschte Dateien sind oft noch da. Fachgerecht gelöscht und schriftlich bestätigt, sind Sie auf der sicheren Seite. IT-Erstgespräch, 30 Min",
+   "bild": "/assets/instagram/18157853665527881.jpg",
+   "link": "https://www.instagram.com/p/DhSr52VjMNW/",
+   "datum": "2026-12-23",
+   "art": "CAROUSEL_ALBUM"
+  },
+  {
+   "id": "18105841931403887",
+   "titel": "Arztbriefe, Gerichtspost und Kontoauszüge gehören zu den persönlichsten Daten überhaupt. Zugriffsrechte, Verschlüsselung und eine geprüfte S",
+   "bild": "/assets/instagram/18105841931403887.jpg",
+   "link": "https://www.instagram.com/reel/DhSarQJhAQO/",
+   "datum": "2026-12-23",
+   "art": "VIDEO"
+  },
   {
    "id": "18160531225531178",
    "titel": "Mehrfaktor heißt: zwei verschiedene Arten von Nachweisen, etwa Wissen und Besitz. Warum ein SMS-Code nur die Mindestlösung ist und Passkeys ",
    "bild": "/assets/instagram/18160531225531178.jpg",
    "link": "https://www.instagram.com/reel/DhQpZmXTnMl/",
    "datum": "2026-12-22",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18034499150919691",
-   "titel": "Hinter jedem Code steckt ein Link, den Sie nicht sehen. Ihr Handy zeigt die Adresse vor dem Öffnen an: Ein Blick darauf genügt. IT-Erstgespr",
-   "bild": "/assets/instagram/18034499150919691.jpg",
-   "link": "https://www.instagram.com/p/DhQHG6BDD1L/",
-   "datum": "2026-12-22",
-   "art": "CAROUSEL_ALBUM"
-  },
-  {
-   "id": "18159006661466502",
-   "titel": "Jahreszeit plus Jahreszahl gehört zu den Mustern, die Angreifer zuerst ausprobieren. Besser sind lange Passphrasen, für jedes Konto eine eig",
-   "bild": "/assets/instagram/18159006661466502.jpg",
-   "link": "https://www.instagram.com/reel/DhP17k9pIep/",
-   "datum": "2026-12-22",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18152392738573542",
-   "titel": "Ihr Kalender zeigt nur freie Zeiten, der Kunde tippt. Weniger Mails, mehr Zeit für die Arbeit. IT-Erstgespräch, 30 Minuten per Teams – jetzt",
-   "bild": "/assets/instagram/18152392738573542.jpg",
-   "link": "https://www.instagram.com/reel/DhOElf-yAXK/",
-   "datum": "2026-12-21",
    "art": "VIDEO"
   }
  ]
