@@ -1,36 +1,36 @@
 {
- "stand": "2026-12-25T06:30",
+ "stand": "2026-12-26T06:30",
  "beitraege": [
+  {
+   "id": "18127590835993208",
+   "titel": "Für Gehaltsabrechnung, Arztbrief oder Ausweiskopie reicht eine normale Mail nicht. Verschlüsseln geht einfacher als gedacht. IT-Erstgespräch",
+   "bild": "/assets/instagram/18127590835993208.jpg",
+   "link": "https://www.instagram.com/reel/DhYX1GbIBkX/",
+   "datum": "2026-12-25",
+   "art": "VIDEO"
+  },
+  {
+   "id": "18104610737095041",
+   "titel": "Lange Passphrase statt Jahreszahl mit Ausrufezeichen. Und merken muss sie sich niemand: Das übernimmt ein Passwortmanager. IT-Erstgespräch, ",
+   "bild": "/assets/instagram/18104610737095041.jpg",
+   "link": "https://www.instagram.com/p/DhX1giWjCVG/",
+   "datum": "2026-12-25",
+   "art": "CAROUSEL_ALBUM"
+  },
+  {
+   "id": "18148741036619912",
+   "titel": "Auf der Baustelle liegen gelassen oder aus dem Auto gestohlen: Ein verlorenes Firmenhandy passiert schnell. Ist es in einer Geräteverwaltung",
+   "bild": "/assets/instagram/18148741036619912.jpg",
+   "link": "https://www.instagram.com/reel/DhXkXEJTgQJ/",
+   "datum": "2026-12-25",
+   "art": "VIDEO"
+  },
   {
    "id": "17931083958204234",
    "titel": "Lösegeld zahlen ist keine Garantie. Eine Kopie getrennt vom Netz oder unveränderbar gespeichert holt Ihre Daten zurück. IT-Erstgespräch, 30 ",
    "bild": "/assets/instagram/17931083958204234.jpg",
    "link": "https://www.instagram.com/reel/DhVzFfHuEuf/",
    "datum": "2026-12-24",
-   "art": "VIDEO"
-  },
-  {
-   "id": "18193544914411243",
-   "titel": "Schluss mit Kopien und Zusätzen im Dateinamen. Jeder frühere Stand bleibt im Verlauf erhalten. IT-Erstgespräch, 30 Minuten per Teams – jetzt",
-   "bild": "/assets/instagram/18193544914411243.jpg",
-   "link": "https://www.instagram.com/p/DhVQsAFDBst/",
-   "datum": "2026-12-24",
-   "art": "CAROUSEL_ALBUM"
-  },
-  {
-   "id": "17996817717073621",
-   "titel": "Wenn alles stillsteht, sucht keiner gern nach Telefonnummern. Eine Seite Papier am Arbeitsplatz sagt, wen man anruft, was man tut und was ma",
-   "bild": "/assets/instagram/17996817717073621.jpg",
-   "link": "https://www.instagram.com/reel/DhU_eQ9saue/",
-   "datum": "2026-12-24",
-   "art": "VIDEO"
-  },
-  {
-   "id": "17972310945232294",
-   "titel": "Schluss mit der Suche in dreißig Einzelchats. Kanäle in Teams bündeln Fragen, Fotos und Dateien je Baustelle oder Kunde. IT-Erstgespräch, 30",
-   "bild": "/assets/instagram/17972310945232294.jpg",
-   "link": "https://www.instagram.com/reel/DhTOUofzyeJ/",
-   "datum": "2026-12-23",
    "art": "VIDEO"
   }
  ]
